@@ -20,26 +20,36 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
             "unit": "",
             "type": "String"
         },
-        {
-            "name": "Geo example",
-            "unit": "",
-            "type": "Geo"
-        },
+       
         {
             "name": "Boolean Example",
             "unit": "",
             "type": "Boolean"
+        }, 
+{
+            "name": "Geo example",
+            "unit": "",
+            "type": "Geo"
         },
         {
             "name": "Generic Example",
             "unit": "",
             "type": "Object"
         }
-    ],
+    ],false, 
     "values": [
         {
             "date": 1655622190774,
-            "value": []
+            "value": [5, "Test", {
+  "type": "Feature",
+  "geometry": {
+    "type": "Point",
+    "coordinates": [125.6, 10.1]
+  },
+  "properties": {
+    "name": "Dinagat Islands"
+  }
+}, ]
         }
     ]
 }
