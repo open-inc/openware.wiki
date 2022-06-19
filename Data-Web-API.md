@@ -31,5 +31,5 @@ Sometimes it is desireable to access live data of certain point in time in the p
 | Parameter|Description|
 |----|----|
 |TIMESTAMP| The timestamp in milliseconds for which lives values will be retrieved. Meaning that the system will return one or more values that were collected before or at the timestamp (timestamp of value `<=` TIMESTAMP|
-|values| Number of values to retreive, e.g. a value of 3 would return the last three value before TIMESTAMP|
+|AMOUNT| Number of values to retreive, e.g. a value of 3 would return the last three value before TIMESTAMP|
 ## Historical
