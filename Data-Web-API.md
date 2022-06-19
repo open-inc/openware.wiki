@@ -1,6 +1,6 @@
 The data web api can be used to retreive data from an running open.WARE instance. The answer will be in JSON Format as described in [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format). All requests must contain a `Authorization `header with an JWT-Bearer-Token or `OD-SESSION` header which contains a valid session for the running instance.  
 
-## Items
+# Items
 The items API can be used to retrieve all items / sensors / data sources an user has access to. The repsonse will be an JSON array containing entries as described in [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
 
 The API is available via:
@@ -14,7 +14,7 @@ You will receive an complete list of all data items available to the user includ
 The result will be filtered list only containig data items that belong to the source
 
 
-## Live
+# Live
 The live API can be used to retrieve live values of a given data item at a given time. The API is available via:
 
 `{{host}}/api/data/live/{{source]]/{{ID}}`
@@ -33,7 +33,7 @@ Sometimes it is desireable to access live data of certain point in time in the p
 |TIMESTAMP| The timestamp in milliseconds for which lives values will be retrieved. Meaning that the system will return one or more values that were collected before or at the desired time(timestamp of value `<=` TIMESTAMP)|
 |AMOUNT| Number of values to retreive, e.g. a value of 3 would return the last three value before TIMESTAMP|
 
-## Historical
+# Historical
 The historical API can be used to retrieve historical batches of data. The API is available via:
 
 `{{host}}/api/data/historical/{{source}}/{{id}}/{{start}}/{{end}}`
