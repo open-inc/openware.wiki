@@ -46,3 +46,35 @@ Action after evaluation:
   "templateType" : "jp"
 }
 ```
+
+## VTL Templates
+The preferred way to create templates is to use Apache Velocity Templates (VTL, [Docs](https://velocity.apache.org/engine/1.7/user-guide.html)). They enable you to have more dynamic templates, e.g. using conditionals and loops. The context object as described above is made in available for templating. You can directly access the fields using the variable name (see Example).
+### VTL Example
+Action before evaluation:
+```JSON
+{
+  "_id" : "ID",
+  "type" : "email",
+  "target" : "$user.email",
+  "topic" : "Alarm $data.name triggered",
+  "payload" : "Der Wert lag bei: $data.values[0].value[$options.item.dimension]",
+  "extra" : { },
+  "label" : "Email Notification",
+  "templateType" : "VTL"
+}
+```
+(As you can see in the 'Payload'-Part, it is possible to have nested expressions)
+
+Action after evaluation:
+```JSON
+{
+  "_id" : "ID",
+  "type" : "email",
+  "target" : "demo@openinc.de",
+  "topic" : "Alarm Temperature Room 1  triggered",
+  "payload" : "Der Wert lag bei: 26 °C",
+  "extra" : { },
+  "label" : "Email Notification",
+  "templateType" : "VTL"
+}
+```
