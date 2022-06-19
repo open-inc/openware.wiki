@@ -21,6 +21,8 @@ The live API can be used to retrieve live values of a given data item at a given
 
 | Parameter|Description|
 |----|----|
+|SOURCE| The `source` tag of the data source the data item belongs to|
+|ID| The data item's `id` within the source|
 
 
 ## Historical
