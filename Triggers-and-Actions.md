@@ -17,8 +17,8 @@ The templating context object gives access to various information that relate to
 
 ## JSON-Path Templates
 You can use JSON-Path to retrieve information from the template context object, by inserting `{{#JSONPATH_STRING_HERE#}}` inside any field of the action. It will get replaced by the value that the JSON-Path resolves to.
-### Example
-Action:
+### JSON-Path Example
+Action before evaluation:
 ```JSON
 {
   "_id" : "ID",
@@ -26,6 +26,21 @@ Action:
   "target" : "{{#$.user.email#}}",
   "topic" : "Alarm {{#$.data.name#}} triggered",
   "payload" : "Der Wert lag bei: {{#$.data.values[0].value[{{#$.options.item.dimension#}}]#}}",
+  "extra" : { },
+  "label" : "Email Notification",
+  "templateType" : "jp"
+}
+```
+(As you can see in the 'Payload'-Part, it is possible to have nested expressions)
+
+Action after evaluation:
+```JSON
+{
+  "_id" : "ID",
+  "type" : "email",
+  "target" : "demo@openinc.de",
+  "topic" : "Alarm Temperature Room 1  triggered",
+  "payload" : "Der Wert lag bei: 26 °C",
   "extra" : { },
   "label" : "Email Notification",
   "templateType" : "jp"
