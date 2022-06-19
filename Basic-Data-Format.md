@@ -59,5 +59,10 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
     }
   ]
 }
-
 ```
+
+| Fieldname  |Description   |
+|---|---|
+| ID  | Unique Identifier within source   |
+|   |   |
+|   |   |
