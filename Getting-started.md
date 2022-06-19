@@ -4,11 +4,11 @@
 3. Add an .env file to customize your instance
 4. Create a Main Class and add the following lines:
 
-`
+```JAVA
 public static void main(String[] args) throws IOException, TimeoutException {
                 ...
 		OpenWareInstance.getInstance(); // Inits the instance based on the .env file
 		OpenWareInstance.getInstance().startInstance(); // Starts all services and Web-APIs
 
 }// main
-`
+```
