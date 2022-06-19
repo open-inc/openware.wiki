@@ -1,4 +1,3 @@
-# Data Web-API
 The data web api can be used to retreive data from an running open.WARE instance. The answer will be in JSON Format as described in [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format). All requests must contain a `Authorization `header with an JWT-Bearer-Token or `OD-SESSION` header which contains a valid session for the running instance.  
 
 ## Items
