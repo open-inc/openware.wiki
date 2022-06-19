@@ -2,7 +2,8 @@
 The data retrieved from an open.WARE instance is formatted as JSON. The structure looks as follows:
 ## Data Model
 ### Data Structure
-```json
+
+```JSON
 {
   "id": "UNIQUE_ID_IN_SOURCE",
   "source": "UNIQUE_NAME_OF_SOURCE",
