@@ -66,3 +66,4 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
 | id  | Unique Identifier within source; globally unique if combined with source |
 | source | Unique Identifier for source; globally unique if combined with id  |
 | name  | Human readable name of the data source/sensor, e.g. 'Server HQ'  |
+| meta| Store meta information about the data source. Can be used to store data, that might be required by third party systems. In the default implemenation this information is not stored immidiately but only after certain periods.   |
