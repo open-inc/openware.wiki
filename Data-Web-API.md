@@ -24,5 +24,8 @@ The live API can be used to retrieve live values of a given data item at a given
 |SOURCE| The `source` tag of the data source the data item belongs to|
 |ID| The data item's `id` within the source|
 
+Sometimes it is desireable to access live data of certain point in time in the past. For this use case the API provides options to define the point in time and the amount of values to retrieve via query parameters 
+
+`{{host}}/api/data/live/:SOURCE/:ID?at=`TIMESTAMP`&values=`AMOUNT``
 
 ## Historical
