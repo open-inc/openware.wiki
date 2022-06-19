@@ -33,6 +33,8 @@ Sometimes it is desireable to access live data of certain point in time in the p
 |TIMESTAMP| The timestamp in milliseconds for which lives values will be retrieved. Meaning that the system will return one or more values that were collected before or at the desired time(timestamp of value `<=` TIMESTAMP)|
 |AMOUNT| Number of values to retreive, e.g. a value of 3 would return the last three value before TIMESTAMP|
 
+The repsonse will be an JSON object containing as described in [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
+
 # Historical
 The historical API can be used to retrieve historical batches of data. The API is available via:
 
@@ -45,3 +47,4 @@ The historical API can be used to retrieve historical batches of data. The API i
 |start| An timestamp indicating the earliest point in time of which data should be retrieved|
 |end| An timestamp indicating the latest point in time of which data should be retrieved|
 
+The repsonse will be an JSON object containing as described in [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
