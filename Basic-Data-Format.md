@@ -70,3 +70,14 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
 | meta| Store meta information about the data source. Can be used to store data, that might be required by third party systems. In the default implemenation this information is not stored immidiately but only after certain periods. Can be any JSON-Structure   |
 | valueTypes| Array describing the values that this data source contains. E.g. for multidimensional sensors such as environment it might contain three entries for temperature, humidity and heat index. Each entry must be an JSON object containing a name, a unit and an type property  |
 | values| Array containing values (actual sensor data). Each entry must be an JSON object containing a date and a value property. The date field contains a unix timestamp in milliseconds. The value field is an array conaining values, as described in 'valueTypes'-field  |
+
+## Value Types within an Data Object
+There are 5 basic types that are used throughout the open.WARE system. All sensor information that should be stored within the system should be assigned one of the types stated in the table below. By assigning a type, the system knows how to handle the data and different services (e.g. aggregation) is automatically available.
+
+| ValueType  |Description   |
+|---|---|
+| Number  | The number type should be used for all numeric values. The system does not differentiate between Integers and Floats. If a value is of type Number aggregation services can be used. Internally the value is mapped to a Java [Double](https://docs.oracle.com/javase/7/docs/api/java/lang/Double.html), thus the max and min values limits apply|
+| String| Can be any string |
+| Boolean| Can be `true` or `false`. If you send data to your open.WARE instance and indicate a boolean value type, the system will automatically try to convert truthy values to `true` and falsy values to `false`|
+| Geo| Any [GeoJSON](https://geojson.org/) Object|
+| Object| Any valid JSON object|
