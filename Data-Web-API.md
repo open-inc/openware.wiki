@@ -5,10 +5,13 @@ The data web api can be used to retreive data from an running open.WARE instance
 The items API can be used to retrieve all items / sensors / data sources an user has access to. The repsonse will be an JSON array containing entries as described in [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
 
 The API is available via:
+
 `{{host}}/api/data/items/`
+
 You will receive an complete list of all data items available to the user including their current value. To limit the results to a specific source, just add the respective source tag as a route parameter:
 
 `{{host}}/api/data/items/source`
+
 The result will be filtered list only containig data items that belong to the source
 
 
