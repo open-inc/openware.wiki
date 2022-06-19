@@ -2,7 +2,7 @@
 
 The data retrieved from an open.WARE instance is formatted as JSON. The structure looks as follows:
 
-`
+```json
 {
     "id": "UNIQUE_ID_IN_SOURCE",
     "name": "HUMAN READABLE NAME",
@@ -52,4 +52,4 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
         }
     ]
 }
-`
+```
