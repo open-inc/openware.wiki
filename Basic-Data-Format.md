@@ -5,10 +5,10 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
 ```json
 {
   "id": "UNIQUE_ID_IN_SOURCE",
+  "source": "UNIQUE_NAME_OF_SOURCE",
   "name": "HUMAN READABLE NAME",
   "meta": {},
   "user": "SAME_AS_SOURCE",
-  "source": "UNIQUE_NAME_OF_SOURCE",
   "valueTypes": [
     {
       "name": "Number Example",
@@ -63,6 +63,6 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
 
 | Fieldname  |Description   |
 |---|---|
-| ID  | Unique Identifier within source   |
-|   |   |
-|   |   |
+| id  | Unique Identifier within source; globally unique if combined with source |
+| source | Unique Identifier for source; globally unique if combined with id  |
+| name  | Human readable name of the data source/sensor, e.g. 'Server HQ'  |
