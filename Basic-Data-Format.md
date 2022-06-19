@@ -85,7 +85,7 @@ There are 5 basic types that are used throughout the open.WARE system. All senso
 ## User Model
 User are also represented as JSON-Structure. Typically you don't have to deal with user objects when accessing the API. Nevertheless as it is sometimes necessary to understand what data about users is stored, we want to explain the most basic user data model:
 
-´´´JSON
+```JSON
 {
   "uid": "ID_OF_USER",
   "name": "NAME_OF_THE_USER",
