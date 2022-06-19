@@ -15,5 +15,12 @@ The result will be filtered list only containig data items that belong to the so
 
 
 ## Live
+The live API can be used to retrieve live values of a given data item at a given time. The api is available via:
+
+`{{host}}/api/data/live/:SOURCE/:ID`
+
+| Parameter|Description|
+|----|----|
+
 
 ## Historical
