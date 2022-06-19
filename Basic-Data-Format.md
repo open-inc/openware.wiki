@@ -1,4 +1,3 @@
-# Basic Data Format
 
 The data retrieved from an open.WARE instance is formatted as JSON. The structure looks as follows:
 
