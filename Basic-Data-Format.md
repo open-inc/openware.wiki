@@ -68,7 +68,7 @@ The data retrieved from an open.WARE instance is formatted as JSON. The structur
 | source | Unique Identifier for source; globally unique if combined with id  |
 | name  | Human readable name of the data source/sensor, e.g. 'Server HQ'  |
 | meta| Store meta information about the data source. Can be used to store data, that might be required by third party systems. In the default implemenation this information is not stored immidiately but only after certain periods. Can be any JSON-Structure   |
-| valueTypes| Array describing the values that this data source contains. E.g. for multidimensional sensors such as environment it might contain three entries for temperature, humidity and heat index. Each entry must be an JSON object containing a name, a unit and an type property  |
+| valueTypes| Array describing the values that this data source contains. E.g. for multidimensional sensors such as environment it might contain three entries for temperature, humidity and heat index. Each entry must be an JSON object containing a name, a unit and an type property. The type value must be any of the available [types](https://github.com/open-inc/openware/wiki/Basic-Data-Format#value-types-within-an-data-object)|
 | values| Array containing values (actual sensor data). Each entry must be an JSON object containing a date and a value property. The date field contains a unix timestamp in milliseconds. The value field is an array conaining values, as described in 'valueTypes'-field  |
 
 ## Value Types within an Data Object
