@@ -35,7 +35,8 @@ Sometimes it is desireable to access live data of certain point in time in the p
 
 ## Historical
 The historical API can be used to retrieve historical batches of data. The API is available via:
-{{host}}/api/data/historical/{{source}}/{{id}}/{{start}}/{{end}}
+
+`{{host}}/api/data/historical/{{source}}/{{id}}/{{start}}/{{end}}`
 
 | Parameter|Description|
 |----|----|
