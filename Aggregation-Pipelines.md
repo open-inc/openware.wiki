@@ -1,13 +1,13 @@
-# Aggregation Pipelines
+
 If you want to query data from the system, but need aggregated data, e.g. the mean value of an hour for a given sensor, you can make use of the aggregation pipeline inside of open.WARE.
 
 That aggregation service handling pipeline is available via API. In order to access it, you need to be authenticated and either provide a valid JWT via Bearer Token or an OD-SESSION Header with an valid session token in the request header.
 
-## Enpoint
+# Enpoint
 The Endpoint is available at
 `{{BASE_URL_OF_OPENWARE}}/api/transform/pipe` via POST Request
 
-## Payload
+# Payload
 You need to provide a payload in the following form
 ```json
 {"stages":[
@@ -22,10 +22,10 @@ The above example shows an exemplary payload. When the service receives a pipeli
 
 If everything is processed correctly, you will get a JSON-response  representing an [DataItem](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
 
-## Stages
+# Stages
 The following stage action are typically available. Some of the actions are only available in the open.WARE EE addon. Depending on  the configuration of your open.WARE Server, shorthands exist. We provide the default shorthands in brackets after the fully qualified name. Both options can be used.
 
-### DiffTransformer
+## DiffTransformer
 Can be used to create difference between values. It takes in the result of the previous stage and substracts consecutive values. This stage relies on its previous stage to get data.
 
     action: de.openinc.opentransformations.DiffTransformer (difference)
@@ -35,7 +35,7 @@ Can be used to create difference between values. It takes in the result of the p
 | initialValue |An optional number that will be used to create the difference with the first value  of the results from the previous stage| Number|
 |laterValuesFirst| Bool-Parameter to switch ordering of the provided data | Boolean|
 
-### Dimension Reduce Transformer
+## Dimension Reduce Transformer
 Can be used to reduce a multidimensional data set (Sensors with more than one value, e.g. Gyroscope with x,y,z) to a single dimension for further processing
 
     action: de.openinc.opentransformations.DimensionReduceTransformer (dimension_reduce)
@@ -44,7 +44,7 @@ Can be used to reduce a multidimensional data set (Sensors with more than one va
 |--|--|--|
 | dimension |Required parameter indicating the dimension to keep| Number|
 
-### Geo Transformer (experimental)
+## Geo Transformer (experimental)
 Provides utility functions to work with geo data. It provides 
  - extractCoords: Used to extract coordinates from GeoJSON to an 2-Tuples Array
  - clusterKMeans: Used to perform clustering of geolocation using KMeans
@@ -71,7 +71,7 @@ Provides utility functions to work with geo data. It provides
 
 Returns a DataItem with Geo-Polygon containing the hulls  (created using Graham-Scan)  as FeatureCollection of the found clusters.
 
-### In Memory Aggregation
+## In Memory Aggregation
 Can be used to to aggregate the provided data using the following operation:
 
  - mean
