@@ -70,3 +70,54 @@ Provides utility functions to work with geo data. It provides
 | minpoints|Minimal number of points in 'epsilon' distance to establish a cluster| Number|
 
 Returns a DataItem with Geo-Polygon containing the hulls  (created using Graham-Scan)  as FeatureCollection of the found clusters.
+
+### In Memory Aggregation
+Can be used to to aggregate the provided data using the following operation:
+
+ - mean
+ - min
+ - max
+ - sum
+ - stdd
+ - variance
+ - count
+ - 
+
+    action: de.openinc.opentransformations.InMemAggregation (transform_aggregation)
+
+<b>Option 1: Define the number of splits</b>
+Split the data into data buckets and perform operation for each bucket.
+| Parameter | Description |  Type|
+|--|--|--|
+| operation|One of the before mentioned operations| String|
+| dimension |Required parameter indicating the dimension to aggregate| Number|
+| start|Unix timestamp (milliseconds) indicating the beginning of the timeframe that should be aggregated| Number|
+| end|Unix timestamp (milliseconds) indicating the end of the timeframe that should be aggregated| Number|
+| splits |Number of splits. It determines how many buckets will be created and how many values therefore will be returned| Number|
+
+<b>Option 2: Create Splits based on the change of the first dimension </b>
+Creates intervals based on the change of the value in the first dimension. Everytime it changes a new databucket will be created and the operation will be performed, e.g. summing up all values until the next change
+| Parameter | Description |  Type|
+|--|--|--|
+| operations|One of the before mentioned operations per dimension (excluding the first dimension)| String[]|
+
+<b>Option 3: Create Splits based on a fixed interval in milliseconds </b>
+Creates intervals based on the provided interval value. E.g. having a minutes data, using an interval of 1000 results in 60 buckets.
+| Parameter | Description |  Type|
+|--|--|--|
+| operation|One of the before mentioned operations| String|
+| dimension |Required parameter indicating the dimension to aggregate| Number|
+| interval| Required parameter indicating the length of the interval in milliseconds | Number|
+
+### Live Data Source
+Can be used to get live values (last recieved values) for a certain point in time. It will add the values of the previous stage to the results, therefore it can be used in chains to retrieve different data sets.
+
+    action: de.openinc.opentransformations.LiveDataSource (live)
+
+| Parameter | Description |  Type|
+|--|--|--|
+| id|ID of the sensor to retrieve values for | String|
+| source|Source of the sensor to retrieve values for | String|
+| at| Timestamp in milliseconds indicating the point in time live values should be retrieved for  | Number|
+| amount| Number of values to retrieve before at | Number|
+| reference| Optional string indicating to only retrieve value with the given reference  | String|
