@@ -10,9 +10,9 @@ The Endpoint is available at
 ## Payload
 You need to provide a payload in the following form
 ```json
-{stages:[
-		{action:"name_of_action", params:{}//Params are specific to action},...
-		{action:"last_action_of_Pipeline", params:{foo:"bar"}
+{"stages":[
+		{"action":"name_of_action", "params":{}},
+		{"action":"last_action_of_Pipeline", "params":{"foo":"bar"}
 		]
 }
 ```
