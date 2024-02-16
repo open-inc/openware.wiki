@@ -18,7 +18,7 @@ You need to provide a payload in the following form
 ```
 The above example shows an exemplary payload. When the service receives a pipeline it will try to process each stage sequentially and pass the resulting data of each action to its successor. Thereby it is possible to multiple transformation steps in sequence.
 
-It is important to note, that after each stage, the system will check if the provided user (JWT or Session) has access to the result of the stage. If not, the pipeline processing will be canceled and an error will be thrown.
+**It is important to note, that after each stage, the system will check if the provided user (JWT or Session) has access to the result of the stage. If not, the pipeline processing will be canceled and an error will be thrown.**
 
 If everything is processed correctly, you will get a JSON-response  representing an [DataItem](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
 
