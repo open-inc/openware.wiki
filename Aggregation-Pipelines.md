@@ -24,7 +24,7 @@ If everything is processed correctly, you will get a JSON-response  representing
 
 ## Stages
 The following stage action are typically available. Some of the actions are only available in the open.WARE EE addon. Depending on  the configuration of your open.WARE Server, shorthands exist. We provide the default shorthands in brackets after the fully qualified name. Both options can be used.
-OW_DE_OPENINC_OW_MIDDLEWARE_SERVICES_TRANSFORMATIONSERVICE={"services":{"source_aggregation":"de.openinc.owee.transformation.DBAggregation", "difference": "de.openinc.opentransformations.DiffTransformer", "math": "de.openinc.opentransformations.MathOperation", "transform_aggregation": "de.openinc.opentransformations.InMemAggregation", "template": "de.openinc.opentransformations.TemplateTransformer", "historical": "de.openinc.opentransformations.RawDataSource", "live": "de.openinc.opentransformations.LiveDataSource", "sync_merge": "de.openinc.opentransformations.SyncMerge","dimension_reduce":"de.openinc.opentransformations.DimensionReduceTransformer", "diffFirstLast":"de.openinc.opentransformations.MeteringConsumption"}}
+
 ### DiffTransformer
 Can be used to create difference between values. It takes in the result of the previous stage and substracts consecutive values. This stage relies on its previous stage to get data.
 
