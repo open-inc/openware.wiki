@@ -11,9 +11,9 @@ The Endpoint is available at
 You need to provide a payload in the following form
 ```json
 {"stages":[
-		{"action":"name_of_action", "params":{}},
-		{"action":"last_action_of_Pipeline", "params":{"foo":"bar"}
-		]
+			{"action":"name_of_action", "params":{}},
+			{"action":"last_action_of_Pipeline", "params":{"foo":"bar"}}
+		  ]
 }
 ```
 The above example shows an exemplary payload. When the service receives a pipeline it will try to process each step sequentially and pass the resulting data of each action to its successor. Thereby it is possible to multiple transformation steps in sequence.
