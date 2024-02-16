@@ -5,7 +5,7 @@ That aggregation service handling pipeline is available via API. In order to acc
 
 ## Enpoint
 The Endpoint is available at
-`{{BASE_URL_OF_OPENWARE}}/api/transform/pipe`
+`{{BASE_URL_OF_OPENWARE}}/api/transform/pipe` via POST Request
 
 ## Payload
 You need to provide a payload in the following form
