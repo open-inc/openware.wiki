@@ -109,7 +109,7 @@ Creates intervals based on the provided interval value. E.g. having a minutes da
 | dimension |Required parameter indicating the dimension to aggregate| Number|
 | interval| Required parameter indicating the length of the interval in milliseconds | Number|
 
-### Live Data Source
+## Live Data Source
 Can be used to get live values (last recieved values) for a certain point in time. It will add the values of the previous stage to the results, therefore it can be used in chains to retrieve different data sets.
 
     action: de.openinc.opentransformations.LiveDataSource (live)
