@@ -86,12 +86,15 @@ Pay attention to the `.value()` when accessing the actual value. If errors occur
 
 # Push or Update Data
 Use the following endpoints to `POST` data to the system:
+
 Adding data:
+
 `{{host}}/api/data/push`
 
 Updating data:
+
 `{{host}}/api/data/update`
 
 
-The body in each case must be an JSON-Object following the [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
-
+The body in each case must be an JSON-Object following the [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format).
+Based on the provided credentials (Header containing JWT oder OD-SESSION) it will be checked, if the user has access to writing this data.
