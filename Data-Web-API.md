@@ -82,5 +82,16 @@ An example filter expression that will only retrieve values where the **first di
 
 `val[0].value()>5 and val[1].value().equals('foo')`
 
-Pay attention to the `.value()` when accessing the actual value. If errors occur during expression evaluation the respective value will be filterd
+Pay attention to the `.value()` when accessing the actual value. If errors occur during expression evaluation the respective value will be filtered
+
+# Push or Update Data
+Use the following endpoints to `POST` data to the system:
+Adding data:
+`{{host}}/api/data/push`
+
+Updating data:
+`{{host}}/api/data/update`
+
+
+The body in each case must be an JSON-Object following the [Basic Data Format](https://github.com/open-inc/openware/wiki/Basic-Data-Format)
 
